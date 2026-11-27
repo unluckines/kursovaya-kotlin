@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- палитра приложения -->
+    <color name="primary">#4F7CFF</color>
+    <color name="primary_dark">#2653C4</color>
+    <color name="primary_soft">#2E4A9E</color>
+    <color name="background">#0A0E17</color>
+    <color name="surface_dark">#131A2B</color>
+    <color name="surface_variant_dark">#1C2540</color>
+    <color name="outline_dark">#2A3555</color>
+    <color name="text_primary">#E9EEF9</color>
+    <color name="text_secondary">#9AA7C2</color>
+    <color name="error_color">#FF6B6B</color>
+    <color name="success_color">#4CD97B</color>
+    <color name="chip_bg">#223052</color>
+    <color name="status_draft">#F2B632</color>
+    <color name="white">#FFFFFF</color>
+
+    <!-- цвета иконки -->
+    <color name="ic_launcher_background">#0A1630</color>
+</resources>

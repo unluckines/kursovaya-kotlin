@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">JobFinder</string>
+    <string name="subtitle">Поиск вакансий и резюме</string>
+
+    <!-- вход и регистрация -->
+    <string name="login">Войти</string>
+    <string name="register">Зарегистрироваться</string>
+    <string name="username_hint">Логин</string>
+    <string name="password_hint">Пароль</string>
+    <string name="no_account_yet">Нет учётной записи? Зарегистрироваться</string>
+    <string name="have_account">Уже есть учётная запись? Войти</string>
+    <string name="username_hint_error">Введите логин</string>
+    <string name="password_hint_error">Введите пароль</string>
+    <string name="username_short_error">Логин должен содержать минимум 3 символа</string>
+    <string name="password_short_error">Пароль должен содержать минимум 5 символов</string>
+    <string name="register_title">Регистрация</string>
+
+    <!-- главный экран -->
+    <string name="mode_jobs">Ищу работу</string>
+    <string name="mode_resumes">Ищу сотрудника</string>
+    <string name="search_hint">Поиск по ключевым словам</string>
+    <string name="filter_experience">Опыт работы</string>
+    <string name="filter_schedule">График работы</string>
+    <string name="filter_salary">Зарплата от, руб.</string>
+    <string name="filter_reset">Сбросить</string>
+    <string name="any_value">Любой</string>
+    <string name="no_results">Ничего не найдено.\nИзмените поисковый запрос или сбросьте фильтры.</string>
+    <string name="no_items">Записей пока нет.\nНажмите «+», чтобы добавить первую.</string>
+    <string name="add_vacancy">Создать вакансию</string>
+    <string name="add_resume">Создать резюме</string>
+    <string name="empty_salary">Зарплата не указана</string>
+
+    <!-- создание и редактирование -->
+    <string name="create_vacancy_title">Новая вакансия</string>
+    <string name="create_resume_title">Новое резюме</string>
+    <string name="edit_vacancy_title">Редактирование вакансии</string>
+    <string name="edit_resume_title">Редактирование резюме</string>
+    <string name="save_draft">Сохранить черновик</string>
+    <string name="publish">Опубликовать</string>
+    <string name="save_changes">Сохранить изменения</string>
+    <string name="to_draft">Отправить в черновик</string>
+    <string name="field_title">Название должности</string>
+    <string name="field_company">Название компании</string>
+    <string name="field_city">Город</string>
+    <string name="field_salary_min">Зарплата от, руб.</string>
+    <string name="field_salary_max">Зарплата до, руб.</string>
+    <string name="field_experience">Опыт работы</string>
+    <string name="field_schedule">График работы</string>
+    <string name="field_description">Описание вакансии</string>
+    <string name="field_description_hint">Описание (условия, контакты)</string>
+    <string name="field_resume_title">Желаемая должность</string>
+    <string name="field_full_name">ФИО</string>
+    <string name="field_salary_desired">Желаемая зарплата, руб.</string>
+    <string name="field_experience_years">Опыт работы, лет</string>
+    <string name="field_skills">Ключевые навыки</string>
+    <string name="field_about">О себе</string>
+    <string name="field_resume_description">Описание (контакты для связи)</string>
+    <string name="field_description_label">Описание</string>
+    <string name="not_specified">Не указано</string>
+    <string name="published">Опубликовано</string>
+    <string name="draft">Черновик</string>
+    <string name="draft_saved">Черновик сохранён</string>
+    <string name="publish_done">Опубликовано</string>
+    <string name="changes_saved">Сохранено</string>
+    <string name="required_field">Обязательное поле</string>
+    <string name="salary_invalid">Введите целое число от 0 до 1 000 000</string>
+    <string name="salary_range_error">Зарплата «от» не может быть больше зарплаты «до»</string>
+
+    <!-- личный кабинет -->
+    <string name="profile_title">Личный кабинет</string>
+    <string name="my_resumes">Ваши резюме</string>
+    <string name="my_vacancies">Ваши вакансии</string>
+    <string name="logout">Выйти из аккаунта</string>
+    <string name="logout_confirm">Завершить сеанс и вернуться на экран входа?</string>
+    <string name="delete_confirm">Удалить «%1$s»? Действие нельзя отменить.</string>
+    <string name="delete">Удалить</string>
+    <string name="cancel">Отмена</string>
+    <string name="profile_empty">Здесь появятся ваши резюме и вакансии.\nНажмите «+» на главном экране, чтобы создать первое объявление.</string>
+    <string name="section_empty">Пока ничего нет</string>
+
+    <!-- прочее -->
+    <string name="author_prefix">Разместил: %1$s</string>
+    <string name="author_resume_prefix">Автор: %1$s</string>
+    <string name="desc_profile">Личный кабинет</string>
+    <string name="desc_logout">Выход из учётной записи</string>
+    <string name="desc_search">Найти</string>
+    <string name="desc_edit">Редактировать</string>
+    <string name="desc_delete">Удалить</string>
+    <string name="desc_toggle_status">Изменить статус публикации</string>
+    <string name="desc_add">Добавить объявление</string>
+</resources>
